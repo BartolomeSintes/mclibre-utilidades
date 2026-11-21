@@ -6656,6 +6656,17 @@
       "creado": "2026-07-26"
     },
     {
+      "serie": "Hello World",
+      "nombre": "Hello World",
+      "número": 31,
+      "año": 2026,
+      "mes": 11,
+      "portada": "hello-world-31-en-202611.jpg",
+      "fichero": "hello-world-31-en-202611.pdf",
+      "idioma": "inglés",
+      "creado": "2026-11-21"
+    },
+    {
       "serie": "Hello World Books",
       "nombre": "The Big Book of Comupting Pedagogy",
       "número": 1,
