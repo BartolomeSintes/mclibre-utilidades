@@ -13168,6 +13168,17 @@
       "creado": "2026-11-13"
     },
     {
+      "serie": "The MagPi",
+      "nombre": "The MagPi",
+      "número": 172,
+      "año": 2026,
+      "mes": 12,
+      "portada": "the-magpi-172-en-202612.jpg",
+      "fichero": "the-magpi-172-en-202612.pdf",
+      "idioma": "inglés",
+      "creado": "2026-12-11"
+    },
+    {
       "serie": "The MagPi Books",
       "nombre": "Edición especial",
       "número": 1,
@@ -16169,6 +16180,17 @@
       "fichero": "pclinuxos-238-en-202611.pdf",
       "idioma": "inglés",
       "creado": "2026-11-06"
+    },
+    {
+      "serie": "The PCLinuxOS Magazine",
+      "nombre": "The PCLinuxOS Magazine",
+      "número": 239,
+      "año": 2026,
+      "mes": 12,
+      "portada": "pclinuxos-239-en-202612.jpg",
+      "fichero": "pclinuxos-239-en-202612.pdf",
+      "idioma": "inglés",
+      "creado": "2026-12-11"
     },
     {
       "serie": "The R Journal",
