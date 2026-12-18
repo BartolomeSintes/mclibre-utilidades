@@ -17856,6 +17856,17 @@
     {
       "serie": "Tino",
       "nombre": "Tino",
+      "número": 107,
+      "año": 2026,
+      "mes": 7,
+      "portada": "tino-107-es-202607.jpg",
+      "fichero": "tino-107-es-202607.pdf",
+      "idioma": "español",
+      "creado": "2026-12-18"
+    },
+    {
+      "serie": "Tino",
+      "nombre": "Tino",
       "número": 108,
       "año": 2026,
       "mes": 9,
@@ -17863,6 +17874,17 @@
       "fichero": "tino-108-es-202609.pdf",
       "idioma": "español",
       "creado": "2026-10-24"
+    },
+    {
+      "serie": "Tino",
+      "nombre": "Tino",
+      "número": 109,
+      "año": 2026,
+      "mes": 11,
+      "portada": "tino-109-es-202611.jpg",
+      "fichero": "tino-109-es-202611.pdf",
+      "idioma": "español",
+      "creado": "2026-12-18"
     },
     {
       "serie": "Wireframe",
