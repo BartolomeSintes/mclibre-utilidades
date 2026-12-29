@@ -2179,6 +2179,17 @@
       "creado": "2026-10-25"
     },
     {
+      "serie": "Edutec",
+      "nombre": "Edutec",
+      "número": 98,
+      "año": 2026,
+      "mes": 12,
+      "portada": "edutec-98-es-202612.jpg",
+      "fichero": "edutec-98-es-202612.pdf",
+      "idioma": "español",
+      "creado": "2026-12-29"
+    },
+    {
       "serie": "Full Circle",
       "nombre": "Full Circle",
       "número": 0,
@@ -4795,6 +4806,17 @@
       "fichero": "full-circle-235-en-202611.pdf",
       "idioma": "inglés",
       "creado": "2026-11-27"
+    },
+    {
+      "serie": "Full Circle",
+      "nombre": "Full Circle",
+      "número": 236,
+      "año": 2026,
+      "mes": 12,
+      "portada": "full-circle-236-en-202612.jpg",
+      "fichero": "full-circle-236-en-202612.pdf",
+      "idioma": "inglés",
+      "creado": "2026-12-29"
     },
     {
       "serie": "Full Circle (rec)",
